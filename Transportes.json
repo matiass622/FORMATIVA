@@ -1,0 +1,22 @@
+[
+  {
+    "Nombre": "Bus Rural / Interurbano",
+    "Precio": 1500
+  },
+  {
+    "Nombre": "Colectivo Urbano",
+    "Precio": 900
+  },
+  {
+    "Nombre": "Metro / Tren Nos",
+    "Precio": 700
+  },
+  {
+    "Nombre": "Micro / Transantiago",
+    "Precio": 730
+  },
+  {
+    "Nombre": "Caminata / Bicicleta",
+    "Precio": 0
+  }
+]
